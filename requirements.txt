@@ -1,0 +1,5 @@
+ollama
+pdf2image
+tqdm
+yt-dlp
+curl_cffi

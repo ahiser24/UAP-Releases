@@ -1,0 +1,19 @@
+# Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Downloads and Generated Files
+Downloads/
+Links/
+yt-dlp
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
