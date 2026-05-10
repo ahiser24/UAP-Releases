@@ -41,7 +41,7 @@ Return ONLY a valid JSON array of objects. No conversational filler. Use the fol
     "location": "City, State, or Coordinates",
     "military_or_gov_agencies": ["Agency 1", "Agency 2"],
     "key_people": ["Witness 1", "Investigator 1"],
-    "brief_summary": "A 2-sentence technical summary of the encounter."
+    "brief_summary": "A one paragraph summary of the event"
   }
 ]
 """
