@@ -1,3 +1,8 @@
+# Main driver script that orchestrates the entire process.
+# Runs the extractor.py script to extract links from the uap-csv.csv file
+# Runs the videos.py script to extract videos from the extracted links.
+
+
 import os
 import sys
 import subprocess

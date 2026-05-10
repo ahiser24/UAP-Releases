@@ -1,3 +1,6 @@
+# Extracts links from the uap-csv.csv file
+# Creates the links directory and populates it with links from the uap-csv.csv file
+
 import csv
 import os
 

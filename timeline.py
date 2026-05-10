@@ -1,3 +1,5 @@
+# Build out a timeline of the events with entity detection and summaries
+
 import os
 import ollama
 import json

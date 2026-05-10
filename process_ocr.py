@@ -1,3 +1,6 @@
+# Runs the OCRPDF.py script and then the timeline.py script
+#OCRPDF.py uses the ollama API to perform OCR on all PDFs in the Downloads/PDF folder and save the output to the Downloads/ocr_output folder
+#timeline.py uses the ollama API to perform OCR on all PDFs in the Downloads/PDF folder and save the output to the Downloads/ocr_output folder
 import subprocess
 import sys
 

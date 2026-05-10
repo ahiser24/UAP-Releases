@@ -1,3 +1,5 @@
+# Perform OCR on all PDFs in the Downloads/PDF folder and save the output to the Downloads/ocr_output folder
+
 import os
 import ollama
 import time
